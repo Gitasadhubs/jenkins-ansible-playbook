@@ -1,0 +1,6 @@
+- name: Local Deployment Playbook
+  hosts: localhost
+  tasks:
+    - name: Print Hello World
+      debug:
+        msg: "Ansible is running from Jenkins!"
